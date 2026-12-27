@@ -1,0 +1,363 @@
+body {
+  background: #0c0b11;
+}
+.aura {
+  position: fixed;
+  inset: -25% 0 auto 10%;
+  height: 90vh;
+  background: radial-gradient(ellipse, #572884, transparent 68%) center/cover;
+  filter: blur(100px);
+  opacity: 0.2;
+  pointer-events: none;
+  z-index: -1;
+  transition: opacity 1s;
+}
+aside {
+  background: #111016e8;
+  z-index: 2;
+}
+aside .genres button:not(.brand) {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+.genres span,
+.guest img {
+  display: block;
+  width: 34px;
+  height: 34px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #34234d center/cover;
+}
+.genres span {
+  transition: transform 0.28s;
+}
+.genres button:hover span {
+  transform: rotate(-9deg) scale(1.13);
+}
+.brand img {
+  animation: soni 6s ease infinite;
+  filter: drop-shadow(0 0 9px #9963ff5e);
+}
+@keyframes soni {
+  0%,
+  88%,
+  100% {
+    scale: 1;
+  }
+  92% {
+    scale: 1.08 0.86;
+  }
+  96% {
+    scale: 0.98 1.08;
+  }
+}
+.dust {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.dust i {
+  position: absolute;
+  font-size: 13px;
+  font-style: normal;
+  text-shadow: 0 0 10px #e3c9ff;
+  animation: twinkle 4s infinite ease-in-out;
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.3);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateY(-8px) rotate(60deg);
+  }
+}
+.screen,
+.sheet[open],
+.now .cover {
+  animation: arrive 0.32s ease-out;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+}
+.spotlight {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 7vw) / 6);
+  gap: 1.4vw;
+  overflow: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  padding: 10px 0;
+}
+.spotlight > div {
+  scroll-snap-align: start;
+  min-width: 0;
+}
+.spotlight button:first-child {
+  width: 100%;
+  display: block;
+  text-align: left;
+}
+.sleeve {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  aspect-ratio: 1;
+  margin-bottom: 12px;
+  background:
+    url(/star.svg) center/38% no-repeat,
+    linear-gradient(130deg, #533a8b, #140c30);
+  transition: 0.3s;
+}
+.sleeve img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.sleeve span {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #d8baff;
+  color: #170b22;
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: 0.3s;
+}
+.spotlight button:is(:hover, :focus-visible) .sleeve span {
+  opacity: 1;
+  transform: none;
+}
+.spotlight button:hover img {
+  transform: scale(1.09);
+}
+.spotlight button:hover .sleeve {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px #8f4dfa36;
+}
+.credit {
+  font-size: 13px;
+  color: var(--gray);
+  margin-top: 3px;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+.credit:hover {
+  text-decoration: underline;
+}
+h2.premieres {
+  margin-bottom: 7px;
+}
+.premieres button {
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  background: #ffffff0b;
+  justify-content: center;
+}
+.premieres button + button {
+  margin: 0;
+}
+.artist-links {
+  display: none;
+}
+.last-songs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 10px;
+}
+.last-songs button {
+  border-radius: 12px;
+  background: #ffffff09;
+  overflow: hidden;
+  text-align: left;
+  padding-right: 12px;
+}
+.last-songs button:hover {
+  background: #b686ff29;
+}
+.last-songs div {
+  min-width: 0;
+}
+.last-songs svg {
+  margin-left: auto;
+}
+.last-songs img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+footer {
+  z-index: 5;
+  backdrop-filter: blur(28px);
+  background: #191721e8;
+  box-shadow: 0 -8px 40px #09081333;
+}
+.now .enlarge {
+  display: grid;
+  place-items: center;
+  position: relative;
+  flex-shrink: 0;
+}
+.enlarge svg {
+  position: absolute;
+  opacity: 0;
+  transition: 0.2s;
+}
+.enlarge:hover svg {
+  opacity: 1;
+  color: #fff;
+}
+.enlarge:hover .cover {
+  filter: brightness(0.5);
+}
+.notice {
+  position: fixed;
+  bottom: 112px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  max-width: 90vw;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 22px;
+  background: #2c2046fa;
+  box-shadow: 0 10px 42px #05021499;
+  border: 1px solid #c09aff55;
+  border-radius: 24px;
+  pointer-events: none;
+  animation: pop 0.3s ease-out;
+  overflow-wrap: anywhere;
+}
+.notice img {
+  width: 26px;
+  animation: soni 1.6s infinite;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    bottom: 96px;
+  }
+}
+button.lit svg.lucide-heart {
+  animation: love 0.36s ease;
+}
+@keyframes love {
+  50% {
+    transform: scale(1.42) rotate(-12deg);
+    filter: drop-shadow(0 0 7px #c28aff);
+  }
+}
+.meter {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  height: 19px;
+}
+.meter i {
+  background: #ca9bff;
+  border-radius: 3px;
+  width: 3px;
+  height: 100%;
+  animation: beats 0.47s infinite alternate;
+}
+.meter i:nth-child(2) {
+  animation-delay: -0.25s;
+}
+.meter i:last-child {
+  animation-duration: 0.36s;
+}
+@keyframes beats {
+  to {
+    transform: scaleY(0.21);
+  }
+}
+@media (max-width: 1100px) {
+  .spotlight {
+    grid-auto-columns: 23.9%;
+  }
+}
+@media (max-width: 800px) {
+  .artist-links {
+    display: flex;
+    gap: 8px;
+    overflow: auto;
+    scrollbar-width: none;
+    margin-top: 12px;
+  }
+  .artist-links button {
+    white-space: nowrap;
+    border-radius: 20px;
+    padding: 8px 14px;
+    background: #231d30;
+    font-size: 13px;
+  }
+  aside > button:not(.brand) {
+    display: none;
+  }
+  .guest {
+    margin-left: auto;
+  }
+  .enlarge svg {
+    opacity: 0.9;
+    width: 14px;
+    filter: drop-shadow(0 0 3px black);
+  }
+}
+@media (max-width: 580px) {
+  .spotlight {
+    grid-auto-columns: 40%;
+    gap: 14px;
+  }
+  .notice {
+    width: max-content;
+  }
+  .premieres {
+    font-size: 19px;
+    gap: 6px;
+  }
+  .now .credit {
+    font-size: 11px;
+  }
+  .now .enlarge .cover {
+    display: block;
+  }
+  .last-songs {
+    display: flex;
+    overflow: auto;
+    scrollbar-width: none;
+  }
+  .last-songs button {
+    min-width: 190px;
+  }
+  .now .sc-source {
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

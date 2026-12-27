@@ -1,0 +1,1 @@
+F:/курсач/Sonora/native/bin/postgres.exe "-D" "F:/курсач/Sonora/data" "-p" "55432" "-h" "127.0.0.1"

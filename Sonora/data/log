@@ -1,0 +1,165 @@
+2026-12-19 16:39:03.604 +03 [12764] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-19 16:39:03.606 +03 [12764] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-19 16:39:03.978 +03 [10020] LOG:  database system was shut down at 2026-12-19 16:38:59 +03
+2026-12-19 16:39:04.046 +03 [12764] LOG:  database system is ready to accept connections
+2026-12-19 16:44:03.927 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 16:44:18.075 +03 [9440] LOG:  checkpoint complete: wrote 129 buffers (0.8%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=14.090 s, sync=0.049 s, total=14.149 s; sync files=70, longest=0.004 s, average=0.001 s; distance=662 kB, estimate=662 kB; lsn=0/188C348, redo lsn=0/188C2B8
+2026-12-19 16:59:03.112 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 16:59:05.020 +03 [9440] LOG:  checkpoint complete: wrote 17 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.882 s, sync=0.014 s, total=1.909 s; sync files=18, longest=0.002 s, average=0.001 s; distance=32 kB, estimate=599 kB; lsn=0/1894410, redo lsn=0/18943B8
+2026-12-19 17:04:03.032 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 17:04:20.230 +03 [9440] LOG:  checkpoint complete: wrote 155 buffers (0.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=17.134 s, sync=0.054 s, total=17.198 s; sync files=108, longest=0.002 s, average=0.001 s; distance=1009 kB, estimate=1009 kB; lsn=0/1990AA8, redo lsn=0/1990A18
+2026-12-19 17:09:03.235 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 17:09:16.068 +03 [9440] LOG:  checkpoint complete: wrote 116 buffers (0.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=12.779 s, sync=0.041 s, total=12.834 s; sync files=88, longest=0.003 s, average=0.001 s; distance=921 kB, estimate=1000 kB; lsn=0/1A76FA0, redo lsn=0/1A76F10
+2026-12-19 17:14:03.073 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 17:14:16.869 +03 [9440] LOG:  checkpoint complete: wrote 125 buffers (0.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=13.726 s, sync=0.053 s, total=13.796 s; sync files=102, longest=0.002 s, average=0.001 s; distance=1000 kB, estimate=1000 kB; lsn=0/1B711E8, redo lsn=0/1B71158
+2026-12-19 17:19:03.882 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 17:19:20.293 +03 [9440] LOG:  checkpoint complete: wrote 148 buffers (0.9%), wrote 3 SLRU buffers; 1 WAL file(s) added, 0 removed, 0 recycled; write=16.247 s, sync=0.068 s, total=16.411 s; sync files=116, longest=0.005 s, average=0.001 s; distance=1182 kB, estimate=1182 kB; lsn=0/1C98DE0, redo lsn=0/1C98D50
+2026-12-19 17:39:03.351 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 17:39:03.812 +03 [9440] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.442 s, sync=0.008 s, total=0.461 s; sync files=5, longest=0.004 s, average=0.002 s; distance=10 kB, estimate=1065 kB; lsn=0/1C9B838, redo lsn=0/1C9B7E0
+2026-12-19 18:24:03.896 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 18:24:04.685 +03 [9440] LOG:  checkpoint complete: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.763 s, sync=0.010 s, total=0.789 s; sync files=8, longest=0.004 s, average=0.002 s; distance=6 kB, estimate=959 kB; lsn=0/1C9D2E8, redo lsn=0/1C9D290
+2026-12-19 21:49:04.008 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 21:49:04.460 +03 [9440] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.430 s, sync=0.007 s, total=0.456 s; sync files=5, longest=0.004 s, average=0.002 s; distance=11 kB, estimate=865 kB; lsn=0/1CA0098, redo lsn=0/1CA0040
+2026-12-19 21:54:04.479 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 21:54:20.508 +03 [9440] LOG:  checkpoint complete: wrote 148 buffers (0.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=15.953 s, sync=0.058 s, total=16.029 s; sync files=154, longest=0.003 s, average=0.001 s; distance=1534 kB, estimate=1534 kB; lsn=0/1E1F9C0, redo lsn=0/1E1F930
+2026-12-19 21:59:04.516 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 21:59:04.967 +03 [9440] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.435 s, sync=0.007 s, total=0.450 s; sync files=5, longest=0.004 s, average=0.002 s; distance=12 kB, estimate=1382 kB; lsn=0/1E22B48, redo lsn=0/1E22AB8
+2026-12-19 22:09:04.984 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:09:10.848 +03 [9440] LOG:  checkpoint complete: wrote 54 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.828 s, sync=0.026 s, total=5.864 s; sync files=27, longest=0.002 s, average=0.001 s; distance=358 kB, estimate=1279 kB; lsn=0/1E7C718, redo lsn=0/1E7C688
+2026-12-19 22:14:04.858 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:14:20.440 +03 [9440] LOG:  checkpoint complete: wrote 139 buffers (0.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=15.511 s, sync=0.055 s, total=15.583 s; sync files=103, longest=0.010 s, average=0.001 s; distance=1549 kB, estimate=1549 kB; lsn=0/2003378, redo lsn=0/1FFFDE0
+2026-12-19 22:19:04.450 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:19:05.247 +03 [9440] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.547 s, sync=0.117 s, total=0.797 s; sync files=6, longest=0.038 s, average=0.020 s; distance=14 kB, estimate=1396 kB; lsn=0/2003930, redo lsn=0/20038D8
+2026-12-19 22:24:04.257 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:24:05.590 +03 [9440] LOG:  checkpoint complete: wrote 12 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.304 s, sync=0.012 s, total=1.337 s; sync files=11, longest=0.004 s, average=0.002 s; distance=37 kB, estimate=1260 kB; lsn=0/200CF00, redo lsn=0/200CEA8
+2026-12-19 22:29:04.593 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:29:17.506 +03 [9440] LOG:  checkpoint complete: wrote 119 buffers (0.7%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=12.831 s, sync=0.068 s, total=12.913 s; sync files=114, longest=0.005 s, average=0.001 s; distance=1394 kB, estimate=1394 kB; lsn=0/2169928, redo lsn=0/2169898
+2026-12-19 22:34:04.527 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:34:04.979 +03 [9440] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.433 s, sync=0.008 s, total=0.453 s; sync files=5, longest=0.005 s, average=0.002 s; distance=12 kB, estimate=1256 kB; lsn=0/216CBC8, redo lsn=0/216CB70
+2026-12-19 22:44:05.003 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:44:05.456 +03 [9440] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.434 s, sync=0.007 s, total=0.453 s; sync files=5, longest=0.005 s, average=0.002 s; distance=12 kB, estimate=1131 kB; lsn=0/216FCB8, redo lsn=0/216FC60
+2026-12-19 22:49:05.458 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:49:07.321 +03 [9440] LOG:  checkpoint complete: wrote 17 buffers (0.1%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.835 s, sync=0.018 s, total=1.863 s; sync files=18, longest=0.004 s, average=0.001 s; distance=60 kB, estimate=1024 kB; lsn=0/2183AB0, redo lsn=0/217EE38
+2026-12-19 22:54:05.325 +03 [9440] LOG:  checkpoint starting: time
+2026-12-19 22:54:06.122 +03 [9440] LOG:  checkpoint complete: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.780 s, sync=0.008 s, total=0.797 s; sync files=8, longest=0.002 s, average=0.001 s; distance=29 kB, estimate=925 kB; lsn=0/2186300, redo lsn=0/21862A8
+2026-12-20 01:54:12.484 +03 [12764] LOG:  client backend (PID 52480) was terminated by exception 0x40010004
+2026-12-20 01:54:12.484 +03 [12764] DETAIL:  Failed process was running: ROLLBACK
+2026-12-20 01:54:12.484 +03 [12764] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-20 01:54:12.488 +03 [12764] LOG:  terminating any other active server processes
+2026-12-20 01:54:12.784 +03 [12764] LOG:  all server processes terminated; reinitializing
+2026-12-20 01:54:13.023 +03 [12764] LOG:  startup process (PID 54264) was terminated by exception 0xC000026B
+2026-12-20 01:54:13.023 +03 [12764] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-20 01:54:13.023 +03 [12764] LOG:  aborting startup due to startup process failure
+2026-12-20 01:54:13.025 +03 [12764] LOG:  database system is shut down
+2026-12-23 17:40:51.836 +03 [50396] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-23 17:40:51.837 +03 [50396] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-23 17:40:51.911 +03 [51152] LOG:  database system was interrupted; last known up at 2026-12-19 22:54:06 +03
+2026-12-23 17:40:58.998 +03 [51152] LOG:  could not open file "./log": sharing violation
+2026-12-23 17:40:58.998 +03 [51152] DETAIL:  Continuing to retry for 30 seconds.
+2026-12-23 17:40:58.998 +03 [51152] HINT:  You might have antivirus, backup, or similar software interfering with the database system.
+2026-12-23 17:41:25.708 +03 [51152] LOG:  syncing data directory (fsync), elapsed time: 33.79 s, current path: ./pg_commit_ts
+2026-12-23 17:41:25.739 +03 [51152] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-23 17:41:25.746 +03 [51152] LOG:  redo starts at 0/21862A8
+2026-12-23 17:41:25.746 +03 [51152] LOG:  invalid record length at 0/21863B0: expected at least 24, got 0
+2026-12-23 17:41:25.746 +03 [51152] LOG:  redo done at 0/2186378 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-23 17:41:25.758 +03 [20640] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-23 17:41:25.776 +03 [20640] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.005 s, total=0.020 s; sync files=3, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/21863B0, redo lsn=0/21863B0
+2026-12-23 17:41:25.788 +03 [50396] LOG:  database system is ready to accept connections
+2026-12-23 17:46:25.785 +03 [20640] LOG:  checkpoint starting: time
+2026-12-23 17:46:26.239 +03 [20640] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.438 s, sync=0.007 s, total=0.455 s; sync files=5, longest=0.004 s, average=0.002 s; distance=18 kB, estimate=18 kB; lsn=0/218AD28, redo lsn=0/218ACD0
+2026-12-23 18:01:25.251 +03 [20640] LOG:  checkpoint starting: time
+2026-12-23 18:01:41.822 +03 [20640] LOG:  checkpoint complete: wrote 124 buffers (0.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=16.388 s, sync=0.149 s, total=16.572 s; sync files=281, longest=0.003 s, average=0.001 s; distance=3697 kB, estimate=3697 kB; lsn=0/2666F00, redo lsn=0/25274B8
+2026-12-23 18:06:25.827 +03 [20640] LOG:  checkpoint starting: time
+2026-12-23 18:06:53.010 +03 [20640] LOG:  checkpoint complete: wrote 243 buffers (1.5%), wrote 4 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=27.085 s, sync=0.075 s, total=27.184 s; sync files=224, longest=0.004 s, average=0.001 s; distance=3392 kB, estimate=3667 kB; lsn=0/28F0DB8, redo lsn=0/28777E8
+2026-12-23 18:11:25.017 +03 [20640] LOG:  checkpoint starting: time
+2026-12-23 18:11:27.732 +03 [20640] LOG:  checkpoint complete: wrote 25 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.690 s, sync=0.014 s, total=2.716 s; sync files=10, longest=0.005 s, average=0.002 s; distance=488 kB, estimate=3349 kB; lsn=0/28F19F8, redo lsn=0/28F19A0
+2026-12-23 18:16:25.747 +03 [20640] LOG:  checkpoint starting: time
+2026-12-23 18:16:29.363 +03 [20640] LOG:  checkpoint complete: wrote 33 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.583 s, sync=0.025 s, total=3.617 s; sync files=28, longest=0.004 s, average=0.001 s; distance=134 kB, estimate=3028 kB; lsn=0/291F0A8, redo lsn=0/2913500
+2026-12-23 18:21:25.375 +03 [20640] LOG:  checkpoint starting: time
+2026-12-23 18:21:27.032 +03 [20640] LOG:  checkpoint complete: wrote 15 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.632 s, sync=0.014 s, total=1.657 s; sync files=13, longest=0.004 s, average=0.002 s; distance=56 kB, estimate=2730 kB; lsn=0/2921868, redo lsn=0/2921810
+2026-12-23 18:26:25.041 +03 [20640] LOG:  checkpoint starting: time
+2026-12-23 18:26:26.037 +03 [20640] LOG:  checkpoint complete: wrote 9 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.978 s, sync=0.011 s, total=0.997 s; sync files=9, longest=0.004 s, average=0.002 s; distance=34 kB, estimate=2461 kB; lsn=0/292A278, redo lsn=0/292A220
+2026-12-23 18:59:23.938 +03 [26884] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-23 18:59:23.939 +03 [1220] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-23 18:59:23.939 +03 [18744] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-23 18:59:23.969 +03 [3004] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-23 19:01:22.342 +03 [50396] LOG:  client backend (PID 42280) was terminated by exception 0xC000013A
+2026-12-23 19:01:22.342 +03 [50396] DETAIL:  Failed process was running: ROLLBACK
+2026-12-23 19:01:22.342 +03 [50396] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-23 19:01:22.342 +03 [50396] LOG:  terminating any other active server processes
+2026-12-23 19:01:22.406 +03 [50396] LOG:  all server processes terminated; reinitializing
+2026-12-23 19:01:22.484 +03 [40632] LOG:  database system was interrupted; last known up at 2026-12-23 18:26:26 +03
+2026-12-23 19:01:26.857 +03 [50396] LOG:  startup process (PID 40632) was terminated by exception 0xC000013A
+2026-12-23 19:01:26.857 +03 [50396] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-23 19:01:26.858 +03 [50396] LOG:  aborting startup due to startup process failure
+2026-12-23 19:01:26.860 +03 [50396] LOG:  database system is shut down
+2026-12-23 19:02:27.741 +03 [49204] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-23 19:02:27.742 +03 [49204] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-23 19:02:27.835 +03 [48840] LOG:  database system was interrupted; last known up at 2026-12-23 18:26:26 +03
+2026-12-23 19:02:34.674 +03 [48840] LOG:  could not open file "./log": sharing violation
+2026-12-23 19:02:34.674 +03 [48840] DETAIL:  Continuing to retry for 30 seconds.
+2026-12-23 19:02:34.674 +03 [48840] HINT:  You might have antivirus, backup, or similar software interfering with the database system.
+2026-12-23 19:03:01.991 +03 [48840] LOG:  syncing data directory (fsync), elapsed time: 34.15 s, current path: ./pg_commit_ts
+2026-12-23 19:03:02.006 +03 [48840] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-23 19:03:02.012 +03 [48840] LOG:  redo starts at 0/292A220
+2026-12-23 19:03:02.012 +03 [48840] LOG:  invalid record length at 0/292A328: expected at least 24, got 0
+2026-12-23 19:03:02.012 +03 [48840] LOG:  redo done at 0/292A2F0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-23 19:03:02.024 +03 [12956] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-23 19:03:02.043 +03 [12956] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.006 s, total=0.022 s; sync files=3, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/292A328, redo lsn=0/292A328
+2026-12-23 19:03:02.056 +03 [49204] LOG:  database system is ready to accept connections
+2026-12-23 19:08:02.055 +03 [12956] LOG:  checkpoint starting: time
+2026-12-23 19:08:07.885 +03 [12956] LOG:  checkpoint complete: wrote 53 buffers (0.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.783 s, sync=0.037 s, total=5.830 s; sync files=42, longest=0.003 s, average=0.001 s; distance=220 kB, estimate=220 kB; lsn=0/296BEB0, redo lsn=0/2961420
+2026-12-23 19:13:02.886 +03 [12956] LOG:  checkpoint starting: time
+2026-12-23 19:13:06.928 +03 [12956] LOG:  checkpoint complete: wrote 22 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.388 s, sync=1.162 s, total=4.042 s; sync files=16, longest=0.160 s, average=0.073 s; distance=114 kB, estimate=209 kB; lsn=0/297DDC0, redo lsn=0/297DD68
+2026-12-23 19:18:02.933 +03 [12956] LOG:  checkpoint starting: time
+2026-12-23 19:18:03.499 +03 [12956] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.550 s, sync=0.007 s, total=0.567 s; sync files=5, longest=0.004 s, average=0.002 s; distance=24 kB, estimate=191 kB; lsn=0/2983E98, redo lsn=0/2983E40
+2026-12-23 19:23:02.509 +03 [12956] LOG:  checkpoint starting: time
+2026-12-23 19:23:03.858 +03 [12956] LOG:  checkpoint complete: wrote 12 buffers (0.1%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.311 s, sync=0.024 s, total=1.350 s; sync files=13, longest=0.010 s, average=0.002 s; distance=66 kB, estimate=178 kB; lsn=0/2994978, redo lsn=0/2994920
+2026-12-23 22:26:16.485 +03 [49204] LOG:  background worker "logical replication launcher" (PID 39168) was terminated by exception 0x40010004
+2026-12-23 22:26:16.485 +03 [49204] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-23 22:26:16.515 +03 [49204] LOG:  terminating any other active server processes
+2026-12-23 22:26:18.088 +03 [49204] LOG:  all server processes terminated; reinitializing
+2026-12-23 22:26:18.582 +03 [49204] LOG:  startup process (PID 43744) was terminated by exception 0xC000026B
+2026-12-23 22:26:18.582 +03 [49204] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-23 22:26:18.599 +03 [49204] LOG:  aborting startup due to startup process failure
+2026-12-23 22:26:18.601 +03 [49204] LOG:  database system is shut down
+2026-12-24 06:27:28.104 +03 [35620] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-24 06:27:28.105 +03 [35620] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-24 06:27:28.242 +03 [42848] LOG:  database system was interrupted; last known up at 2026-12-23 19:23:03 +03
+2026-12-24 06:27:37.756 +03 [42848] LOG:  could not open file "./log": sharing violation
+2026-12-24 06:27:37.756 +03 [42848] DETAIL:  Continuing to retry for 30 seconds.
+2026-12-24 06:27:37.756 +03 [42848] HINT:  You might have antivirus, backup, or similar software interfering with the database system.
+2026-12-24 06:28:05.233 +03 [42848] LOG:  syncing data directory (fsync), elapsed time: 36.99 s, current path: ./pg_commit_ts
+2026-12-24 06:28:05.253 +03 [42848] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-24 06:28:05.256 +03 [42848] LOG:  redo starts at 0/2994920
+2026-12-24 06:28:05.256 +03 [42848] LOG:  invalid record length at 0/2994A28: expected at least 24, got 0
+2026-12-24 06:28:05.256 +03 [42848] LOG:  redo done at 0/29949F0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-24 06:28:05.265 +03 [17860] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-24 06:28:05.279 +03 [17860] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.004 s, total=0.016 s; sync files=3, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/2994A28, redo lsn=0/2994A28
+2026-12-24 06:28:05.292 +03 [35620] LOG:  database system is ready to accept connections
+2026-12-24 06:33:05.290 +03 [17860] LOG:  checkpoint starting: time
+2026-12-24 06:33:10.526 +03 [17860] LOG:  checkpoint complete: wrote 24 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.658 s, sync=1.114 s, total=5.237 s; sync files=21, longest=0.100 s, average=0.054 s; distance=66 kB, estimate=66 kB; lsn=0/29A5630, redo lsn=0/29A55D8
+2026-12-24 06:38:05.538 +03 [17860] LOG:  checkpoint starting: time
+2026-12-24 06:38:06.216 +03 [17860] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.662 s, sync=0.006 s, total=0.679 s; sync files=5, longest=0.003 s, average=0.002 s; distance=27 kB, estimate=62 kB; lsn=0/29AC3D0, redo lsn=0/29AC378
+2026-12-24 06:43:05.222 +03 [17860] LOG:  checkpoint starting: time
+2026-12-24 06:43:07.568 +03 [17860] LOG:  checkpoint complete: wrote 21 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.320 s, sync=0.019 s, total=2.347 s; sync files=19, longest=0.004 s, average=0.001 s; distance=83 kB, estimate=83 kB; lsn=0/29C1168, redo lsn=0/29C1110
+2026-12-26 21:48:21.966 +03 [35324] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-26 21:48:21.967 +03 [35324] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-26 21:48:22.270 +03 [55568] LOG:  database system was interrupted; last known up at 2026-12-24 06:43:07 +03
+2026-12-26 21:48:29.583 +03 [55568] LOG:  could not open file "./log": sharing violation
+2026-12-26 21:48:29.583 +03 [55568] DETAIL:  Continuing to retry for 30 seconds.
+2026-12-26 21:48:29.583 +03 [55568] HINT:  You might have antivirus, backup, or similar software interfering with the database system.
+2026-12-26 21:48:56.140 +03 [55568] LOG:  syncing data directory (fsync), elapsed time: 33.86 s, current path: ./pg_commit_ts
+2026-12-26 21:48:56.253 +03 [55568] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-26 21:48:56.295 +03 [55568] LOG:  redo starts at 0/29C1110
+2026-12-26 21:48:56.295 +03 [55568] LOG:  invalid record length at 0/29C1218: expected at least 24, got 0
+2026-12-26 21:48:56.295 +03 [55568] LOG:  redo done at 0/29C11E0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-26 21:48:56.359 +03 [53496] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-26 21:48:56.529 +03 [53496] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.057 s, total=0.200 s; sync files=3, longest=0.028 s, average=0.019 s; distance=0 kB, estimate=0 kB; lsn=0/29C1218, redo lsn=0/29C1218
+2026-12-26 21:48:56.571 +03 [35324] LOG:  database system is ready to accept connections
+2026-12-26 21:53:56.540 +03 [53496] LOG:  checkpoint starting: time
+2026-12-26 21:53:57.194 +03 [53496] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.429 s, sync=0.128 s, total=0.655 s; sync files=5, longest=0.034 s, average=0.026 s; distance=16 kB, estimate=16 kB; lsn=0/29C5600, redo lsn=0/29C55A8

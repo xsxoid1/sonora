@@ -1,0 +1,261 @@
+.v-title,
+.v-tools,
+.playlist-tools,
+.playlist-banner,
+.sky-data {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.v-title,
+.sky-data {
+  justify-content: space-between;
+}
+.v-title button,
+.sky-data button {
+  color: #d7bcff;
+  background: #b28afa18;
+  border: 1px solid #d5bdff22;
+  padding: 9px 14px;
+  border-radius: 22px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.v-tools {
+  margin: 18px 0;
+  flex-wrap: wrap;
+}
+.v-tools label {
+  flex: 1;
+  min-width: 145px;
+  margin-right: auto;
+}
+.v-tools select,
+.playlist-tools textarea {
+  font: inherit;
+  font-size: 14px;
+  padding: 12px;
+  border: 1px solid #fff1;
+  color: #ece3ff;
+  background: #23212c;
+  border-radius: 13px;
+}
+.playlist-tools textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+.v-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(150px, 43%), 1fr));
+  gap: 26px 18px;
+}
+.v-target {
+  text-align: left;
+  width: 100%;
+}
+.v-target div,
+.vault-item,
+.playlist-banner > div {
+  min-width: 0;
+}
+.v-target b svg {
+  width: 13px;
+  height: 13px;
+  vertical-align: middle;
+  color: #d0abff;
+}
+.v-grid .v-target {
+  display: block;
+}
+.v-grid .sleeve-thumb {
+  margin-bottom: 10px;
+}
+.sleeve-thumb {
+  display: grid;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #603d96, #27173f);
+  transition: 0.25s;
+  flex: none;
+}
+.sleeve-thumb.collage {
+  grid-template-columns: 1fr 1fr;
+}
+.sleeve-thumb i {
+  background-size: cover, 45%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.kind3 .sleeve-thumb {
+  border-radius: 50%;
+}
+.v-target:hover .sleeve-thumb {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px #a077ee33;
+}
+.v-list .vault-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  gap: 10px;
+  border-radius: 14px;
+}
+.v-list .vault-item:hover {
+  background: #ffffff0b;
+}
+.v-list .sleeve-thumb {
+  width: 52px;
+  border-radius: 9px;
+}
+.v-list .v-target > svg {
+  margin-left: auto;
+}
+.playlist-tools {
+  gap: 7px;
+}
+.playlist-tools > button {
+  padding: 7px;
+}
+.playlist-tools > button svg {
+  width: 17px;
+}
+.playlist-tools form {
+  grid-template-columns: minmax(0, 1fr);
+}
+.playlist-tools form small {
+  white-space: normal;
+}
+.playlist-banner {
+  padding: 22px;
+  margin-top: 12px;
+  background: linear-gradient(130deg, #6a388e66, #b187f211);
+  border-radius: 20px;
+  gap: 20px;
+}
+.playlist-banner h2 {
+  margin: 0 0 8px;
+}
+.playlist-banner p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.playlist-banner .sleeve-thumb {
+  width: min(28%, 148px);
+}
+.universe h2 svg {
+  color: #c79bff;
+  width: 30px;
+  height: 30px;
+}
+.sky {
+  height: clamp(390px, 56vh, 660px);
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px;
+  background:
+    radial-gradient(ellipse at 48% 40%, #b576ff55, transparent 36%),
+    radial-gradient(ellipse at 22% 64%, #322773, transparent 60%),
+    linear-gradient(130deg, #110e23, #2c1442 70%, #100c24);
+  box-shadow: inset 0 0 0 1px #fff1;
+}
+.sky > i {
+  position: absolute;
+  background: white;
+  width: 2px;
+  height: 2px;
+  box-shadow: 0 0 5px white;
+  border-radius: 100%;
+  animation: starlit 3s ease-in-out infinite alternate;
+}
+@keyframes starlit {
+  to {
+    opacity: 0.08;
+  }
+}
+.sky svg.constellation {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  stroke: #ecdaff3c;
+  stroke-width: 0.2;
+  fill: none;
+  stroke-dasharray: 1 1;
+}
+.sky .planet {
+  position: absolute;
+  transform: translate(-50%, -40%);
+  flex-direction: column;
+  gap: 6px;
+  max-width: 29%;
+  font-size: clamp(11px, 1.35vw, 15px);
+}
+.planet span {
+  line-height: 0.94;
+  color: #ffdbeb;
+  text-shadow:
+    0 0 12px #fff,
+    0 0 30px #da78ff;
+  animation: starDrift 3s ease-in-out infinite alternate;
+}
+.planet:nth-of-type(even) span {
+  color: #9edbff;
+}
+.planet b {
+  max-width: 100%;
+  padding: 4px 8px;
+  border-radius: 20px;
+}
+.planet:is(:hover, [aria-pressed="true"]) b {
+  background: #e8d8ff;
+  color: #1b102d;
+}
+@keyframes starDrift {
+  to {
+    transform: translateY(-5px) rotate(12deg);
+  }
+}
+.sky-data {
+  padding: 18px 10px;
+}
+.sky-data > div {
+  min-width: 0;
+}
+@media (max-width: 540px) {
+  .v-title,
+  .v-tools {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .v-title button,
+  .sky-data button {
+    font-size: 12px;
+    padding: 8px 10px;
+    gap: 6px;
+  }
+  .v-tools label {
+    min-width: 100%;
+  }
+  .v-title h2 {
+    font-size: 20px;
+  }
+  .v-tools select {
+    flex: 1;
+  }
+  .playlist-banner {
+    padding: 12px;
+  }
+  .v-target small {
+    font-size: 12px;
+  }
+}
+.vault .v-tools input { min-width:0; width:100% }
+.vault .playlist-tools>button:focus-visible, .vault .v-target:focus-visible,.planet:focus-visible {outline:2px solid #c594ff;outline-offset:3px}
+.vault .v-list .playlist-tools {flex:none}
+.playlist-banner .playlist-tools{margin:8px 0 0 -7px}
+.playlist-banner h2{overflow-wrap:anywhere}
+.v-grid .vault-item,.playlist-banner {animation:relIn .28s ease-out}
+@media (prefers-reduced-motion: reduce){
+ .sky>i, .sky .planet span, .v-grid .vault-item,.playlist-banner {animation:none}
+}

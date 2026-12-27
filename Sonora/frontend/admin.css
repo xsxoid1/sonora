@@ -1,0 +1,113 @@
+.studio .stats,
+.studio form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.studio .stats > div,
+.studio details {
+  background: #1b1922;
+  padding: 20px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+.studio .stats b {
+  font-size: 30px;
+  color: var(--purple);
+}
+.studio summary {
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 700;
+}
+.studio details,
+.studio form,
+.studio .tools {
+  margin: 18px 0;
+}
+.studio label {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: transparent;
+  padding: 0;
+  border: 0;
+  font-size: 13px;
+}
+.studio input,
+.studio button {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #282530;
+  font-size: 14px;
+}
+.studio input:focus {
+  outline: 2px solid var(--purple);
+}
+.studio input[type="file"] {
+  font-size: 12px;
+}
+.studio ::file-selector-button {
+  border: none;
+  border-radius: 5px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.studio form button {
+  align-self: end;
+  background: var(--purple);
+  color: #171320;
+  font-weight: 750;
+  justify-content: center;
+}
+.studio button:disabled {
+  opacity: 0.6;
+}
+.studio [role="status"] {
+  color: #ceafff;
+}
+.studio .entry,
+.studio .tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.studio .tools {
+  flex-wrap: wrap;
+}
+.studio .entry {
+  border-bottom: 1px solid #ffffff12;
+  padding: 10px 0;
+}
+.studio .entry div {
+  min-width: 0;
+}
+.studio .entry button {
+  flex: none;
+}
+@media (max-width: 980px) {
+  .studio form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .studio .stats {
+    gap: 4px;
+  }
+  .studio .stats > div {
+    padding: 10px 5px;
+    text-align: center;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+  .studio .stats b {
+    font-size: 21px;
+  }
+}
+.audit>div:not(.scroll){display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:15px 0}
+.audit .scroll{overflow:auto;max-height:420px;border-radius:12px;background:#191720}
+.audit table{border-collapse:collapse;font-size:13px;width:100%;white-space:nowrap;text-align:left}
+.audit th,.audit td{padding:10px;border-bottom:1px solid #ffffff14}
+.audit th{position:sticky;top:0;background:#292333;color:#dccaff}
+.audit select{max-width:100%;padding:10px;border-radius:8px}
+.audit td button{background:none;color:#c39bff;padding:0}
+.audit button:disabled{opacity:.45}

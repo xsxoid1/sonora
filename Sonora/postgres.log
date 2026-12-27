@@ -1,0 +1,35 @@
+2026-12-26 22:50:03.722 +03 [26200] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-26 22:50:03.723 +03 [26200] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-26 22:50:03.957 +03 [56644] LOG:  database system was shut down at 2026-12-26 22:49:38 +03
+2026-12-26 22:50:04.014 +03 [26200] LOG:  database system is ready to accept connections
+2026-12-26 22:50:39.629 +03 [26200] LOG:  received fast shutdown request
+2026-12-26 22:50:39.659 +03 [26200] LOG:  aborting any active transactions
+2026-12-26 22:50:39.665 +03 [26200] LOG:  background worker "logical replication launcher" (PID 58960) exited with exit code 1
+2026-12-26 22:50:39.671 +03 [55788] LOG:  shutting down
+2026-12-26 22:50:39.710 +03 [55788] LOG:  checkpoint starting: shutdown immediate
+2026-12-26 22:50:39.870 +03 [55788] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.035 s, total=0.199 s; sync files=3, longest=0.018 s, average=0.012 s; distance=0 kB, estimate=0 kB; lsn=0/29C5810, redo lsn=0/29C5810
+2026-12-26 22:50:39.943 +03 [26200] LOG:  database system is shut down
+2026-12-26 22:50:44.308 +03 [34156] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-26 22:50:44.309 +03 [34156] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-26 22:50:44.541 +03 [2548] LOG:  database system was shut down at 2026-12-26 22:50:39 +03
+2026-12-26 22:50:44.643 +03 [34156] LOG:  database system is ready to accept connections
+2026-12-26 22:50:50.396 +03 [19892] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-26 22:50:50.643 +03 [34156] LOG:  received fast shutdown request
+2026-12-26 22:50:50.685 +03 [34156] LOG:  aborting any active transactions
+2026-12-26 22:50:50.698 +03 [34156] LOG:  background worker "logical replication launcher" (PID 18816) exited with exit code 1
+2026-12-26 22:50:50.700 +03 [32752] LOG:  shutting down
+2026-12-26 22:50:50.726 +03 [32752] LOG:  checkpoint starting: shutdown immediate
+2026-12-26 22:50:50.977 +03 [32752] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.129 s, total=0.277 s; sync files=7, longest=0.035 s, average=0.019 s; distance=16 kB, estimate=16 kB; lsn=0/29C9A28, redo lsn=0/29C9A28
+2026-12-26 22:50:51.072 +03 [34156] LOG:  database system is shut down
+2026-12-26 23:03:14.349 +03 [22772] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+2026-12-26 23:03:14.350 +03 [22772] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-26 23:03:14.506 +03 [18428] LOG:  database system was shut down at 2026-12-26 22:50:50 +03
+2026-12-26 23:03:14.596 +03 [22772] LOG:  database system is ready to accept connections
+2026-12-26 23:04:52.896 +03 [22772] LOG:  client backend (PID 30040) was terminated by exception 0xC000013A
+2026-12-26 23:04:52.896 +03 [22772] DETAIL:  Failed process was running: COMMIT
+2026-12-26 23:04:52.896 +03 [22772] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-26 23:04:52.896 +03 [22772] LOG:  terminating any other active server processes
+2026-12-26 23:04:52.918 +03 [22772] LOG:  all server processes terminated; reinitializing
+2026-12-26 23:04:53.023 +03 [48188] LOG:  database system was interrupted; last known up at 2026-12-26 23:03:14 +03
+^C
